@@ -54,3 +54,4 @@ bowtie2 -x refs/ref -1 trimmed/sample_R1.fq -2 trimmed/sample_R2.fq -S alignemen
 mkdir "$HOME/MNGS2/tanoti_alignment"
 tanoti –r reference.fa –i input1.fq input2.fq -o output.sam –p 1
 ```
+See previous training notes for changing from .sam to .bam, assessing mappings using SAMSTATS and visulaisations.
