@@ -52,6 +52,5 @@ bowtie2 -x refs/ref -1 trimmed/sample_R1.fq -2 trimmed/sample_R2.fq -S alignemen
 
 ```{r,eval=FALSE,error=FALSE,warning=FALSE,message=FALSE,echo=TRUE}
 mkdir "$HOME/MNGS2/tanoti_alignment"
-bowtie2 -x refs/ref -1 trimmed/sample_R1.fq -2 trimmed/sample_R2.fq -S tanoti_alignment/sample.sam 
-```
 tanoti –r reference.fa –i input1.fq input2.fq -o output.sam –p 1
+```
